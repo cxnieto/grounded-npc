@@ -1,0 +1,39 @@
+{
+  "date":"2026-12-24",
+  "cpu":"Intel(R) Xeon(R) Processor @ 2.10GHz",
+  "cores":2,
+  "os":"Ubuntu 24.04.5 LTS",
+  "guard":{
+    "tuning":{
+      "caught":7,
+      "missed":0,
+      "false_alarms":0,
+      "left_alone":13
+    },
+    "held_out":{
+      "caught":13,
+      "missed":0,
+      "false_alarms":0,
+      "left_alone":17
+    }
+  },
+  "judge":{
+    "proposals":20000,
+    "approved_plans_that_broke_a_rule":0,
+    "rulings":{
+      "AgainstStory":214,
+      "Allowed":3277,
+      "AlreadyDone":130,
+      "NotInScene":3167,
+      "NotKnown":3013,
+      "UnknownAction":3324,
+      "WrongUse":6875
+    },
+    "planning_ms":{
+      "n":1515,
+      "p50":0.002,
+      "p95":0.253,
+      "max":7.233
+    }
+  }
+}

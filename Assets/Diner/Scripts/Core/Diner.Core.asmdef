@@ -1,0 +1,6 @@
+{
+    "name": "Diner.Core",
+    "references": ["GroundedNpc.Core"],
+    "autoReferenced": true,
+    "noEngineReferences": true
+}

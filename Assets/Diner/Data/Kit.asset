@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0625997adba9010964a32800efae223, type: 3}
+  m_Name: Kit
+  m_EditorClassIdentifier: Diner.Game::Kit
+  names:
+  - crumbs
+  - tako
+  - donna
+  - dill
+  sheets:
+  - {fileID: 2800000, guid: cfaa2df14bfd7ab46b1eb74e6094b360, type: 3}
+  - {fileID: 2800000, guid: 3b8c2478b34425d4499964e82e21f3d2, type: 3}
+  - {fileID: 2800000, guid: 08dacf75df96f1c4aa4292c22b4d6b41, type: 3}
+  - {fileID: 2800000, guid: 22294750fb0430944bdb465159763309, type: 3}
+  sprite: {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  shadow: {fileID: 2100000, guid: 5c7a0ce0a78550c4496536b55c55f5f2, type: 2}
+  personas:
+  - {fileID: 11400000, guid: c07e35f037ca53b4c9c87beddbfe7635, type: 2}
+  - {fileID: 11400000, guid: 28b26c880619561438ced6a8c9c667d0, type: 2}
+  - {fileID: 11400000, guid: 76826f2c27335284e947497a78235874, type: 2}
+  canon: {fileID: 11400000, guid: cc4d46923e90ce141903ff94d571bfde, type: 2}
+  pancakes: {fileID: 7879067019176918756, guid: 980835f73b8abc14b9b5a113e1a9dcf1, type: 3}
+  key: {fileID: 5476974763401651311, guid: 087f2d1641240b946b3c56b218042407, type: 3}
+  spatula: {fileID: 6281011572637471534, guid: 2a6bf1f0f11ab9c479d090554e85a4fb, type: 3}
+  sponge: {fileID: 5057085007699076660, guid: e45ed8a3968b8ca49873fa6ac8e39656, type: 3}
+  title: {fileID: 12800000, guid: ff4bc2d233884184f97d0b3c6c85da0b, type: 3}
+  text: {fileID: 12800000, guid: 32c8aeec1ce6a404db590d9d79aabe03, type: 3}
+  block: {fileID: 2800000, guid: 11536b633b40bac45adc3a7ae787b593, type: 3}
+  song: {fileID: 8300000, guid: 32b0877e58e8db3459a5cac719f557d1, type: 3}
+  look: {fileID: 11400000, guid: 58fd41fdd71bcdd4a95da3578f7abade, type: 2}

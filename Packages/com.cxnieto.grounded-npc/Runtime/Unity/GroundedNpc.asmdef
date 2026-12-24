@@ -1,0 +1,5 @@
+{
+    "name": "GroundedNpc",
+    "references": ["GroundedNpc.Core"],
+    "autoReferenced": true
+}

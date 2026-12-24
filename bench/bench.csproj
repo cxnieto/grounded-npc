@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <RootNamespace>Bench</RootNamespace>
+    <UseAppHost>false</UseAppHost>
+    <RollForward>Major</RollForward>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Packages/com.cxnieto.grounded-npc/Runtime/Core/*.cs" />
+    <Compile Include="../Assets/Diner/Scripts/Core/*.cs" />
+    <Compile Include="../Assets/Diner/Bench/*.cs" />
+  </ItemGroup>
+</Project>

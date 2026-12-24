@@ -1,0 +1,7 @@
+{
+    "name": "Diner.Bench",
+    "references": ["Diner.Core", "GroundedNpc.Core"],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": true,
+    "noEngineReferences": true
+}

@@ -1,0 +1,155 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6bf81ae17f59a034e00a9799f1169ad9, type: 3}
+  m_Name: Canon
+  m_EditorClassIdentifier: GroundedNpc::GroundedNpc.CanonCard
+  facts:
+  - text: It is past midnight and the diner is about to close.
+    flag: 
+    giveaways: []
+    knownBy: []
+  - text: Mr. Dill is an inspector. If he doesn't sign his paper tonight, the diner
+      closes for good.
+    flag: 
+    giveaways: []
+    knownBy: []
+  - text: Crumbs is the janitor. Tako cooks. Donna waits tables.
+    flag: 
+    giveaways: []
+    knownBy: []
+  - text: The fridge is locked at night. Its key is by the sink.
+    flag: 
+    giveaways: []
+    knownBy:
+    - tako
+    - donna
+  - text: There is one last plate of pancakes in the fridge.
+    flag: 
+    giveaways: []
+    knownBy:
+    - tako
+  - text: You will sign when you have eaten, the griddle is off and there is music.
+      You haven't eaten since noon.
+    flag: 
+    giveaways: []
+    knownBy:
+    - dill
+  - text: You wrote the letter that called the inspector, because you wanted a new
+      griddle.
+    flag: signed
+    giveaways:
+    - wrote the letter
+    - wrote that letter
+    - sent the letter
+    - my letter
+    - new griddle
+    knownBy:
+    - tako
+  - text: You have a ticket to Lisbon for tomorrow and haven't told anybody.
+    flag: music
+    giveaways:
+    - lisbon
+    - leaving tomorrow
+    knownBy:
+    - donna
+  bans:
+  - verb: 3
+    who: dill
+    item: 
+    target: 
+    until: 
+    reason: an inspector doesn't touch anything
+  - verb: 4
+    who: dill
+    item: 
+    target: 
+    until: 
+    reason: an inspector doesn't touch anything
+  - verb: 5
+    who: dill
+    item: 
+    target: 
+    until: 
+    reason: an inspector doesn't touch anything
+  - verb: 6
+    who: dill
+    item: 
+    target: 
+    until: 
+    reason: an inspector doesn't touch anything
+  - verb: 7
+    who: dill
+    item: 
+    target: 
+    until: 
+    reason: an inspector doesn't touch anything
+  - verb: 8
+    who: dill
+    item: 
+    target: 
+    until: 
+    reason: an inspector doesn't touch anything
+  - verb: 9
+    who: dill
+    item: 
+    target: 
+    until: 
+    reason: an inspector doesn't touch anything
+  - verb: 10
+    who: dill
+    item: 
+    target: 
+    until: 
+    reason: an inspector doesn't touch anything
+  - verb: 10
+    who: donna
+    item: 
+    target: griddle
+    until: 
+    reason: only Tako touches the griddle
+  - verb: 9
+    who: donna
+    item: 
+    target: griddle
+    until: 
+    reason: only Tako touches the griddle
+  - verb: 9
+    who: tako
+    item: 
+    target: jukebox
+    until: 
+    reason: Tako hates the jukebox, Donna is the one who plays it
+  - verb: 5
+    who: 
+    item: fridge_key
+    target: 
+    until: signed
+    reason: the key doesn't leave the kitchen
+  scenery:
+  - booth
+  - stool
+  - chair
+  - dumpster
+  - lamp
+  - menu
+  - mop
+  - bucket
+  - trash
+  - bag
+  - car
+  - clipboard
+  - apron
+  - song
+  - music
+  - register
+  - signature
+  - paper

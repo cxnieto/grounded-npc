@@ -1,0 +1,6 @@
+{
+    "name": "Diner.Editor",
+    "references": ["Diner.Game", "Diner.Core", "Diner.Bench", "GroundedNpc", "GroundedNpc.Core", "Unity.RenderPipelines.Core.Runtime"],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": true
+}

@@ -1,0 +1,14 @@
+{
+  "name": "com.cxnieto.grounded-npc",
+  "version": "0.1.0",
+  "displayName": "Grounded NPC",
+  "description": "Characters that talk with a language model on the player's computer, and only do what the scene and the story allow.",
+  "unity": "6000.3",
+  "license": "MIT",
+  "author": { "name": "Christian Xavier Nieto", "url": "https://github.com/cxnieto" },
+  "keywords": ["npc", "llm", "ai", "goap", "dialogue"],
+  "dependencies": {
+    "com.unity.modules.ai": "1.0.0",
+    "com.unity.modules.physics": "1.0.0"
+  }
+}

@@ -1,0 +1,5 @@
+{
+    "name": "Diner.Game",
+    "references": ["Diner.Core", "GroundedNpc.Core", "GroundedNpc", "Unity.InputSystem", "Unity.RenderPipelines.Core.Runtime", "UnityEngine.UI"],
+    "autoReferenced": true
+}

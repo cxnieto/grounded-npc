@@ -1,0 +1,1 @@
+await Benchmark.Run(args);
